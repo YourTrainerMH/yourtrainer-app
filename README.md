@@ -1,3 +1,9 @@
+# YourTrainer App
+
+YourTrainer App is an independent fork of [T3 Code](https://github.com/pingdotgg/t3code). The development branch is `yourtrainer-main`, based on T3 Code `v0.1.16`. See [YourTrainer maintenance and releases](./docs/operations/yourtrainer.md) for the stable-release update process and the current platform scope.
+
+## Upstream documentation
+
 <p align="center">
   <a href="https://t3.codes">
     <img src="./assets/prod/t3-black-web-icon-192x192.png" width="80" height="80" alt="T3 Code logo" />

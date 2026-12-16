@@ -17,15 +17,13 @@ import { ChildProcess, ChildProcessSpawner } from "effect/process";
 
 const encodeJson = Schema.encodeEffect(Schema.fromJsonString(Schema.Unknown));
 
+// Re-enable export checks for client-runtime, contracts, shared and source-control-core with the native clients.
 const EXPORT_WORKSPACES = [
   "apps/server",
   "apps/desktop",
   "apps/web",
-  "packages/client-runtime",
-  "packages/contracts",
   "packages/effect-acp",
   "packages/effect-codex-app-server",
-  "packages/shared",
   "packages/ssh",
   "packages/tailscale",
   "packages/provider-core",
@@ -41,7 +39,6 @@ const EXPORT_WORKSPACES = [
   "packages/secret-provider-core",
   "packages/secret-provider-definitions",
   "packages/secret-provider-onepassword",
-  "packages/source-control-core",
   "packages/source-control-cursor-origin",
   "packages/source-control-definitions",
   "packages/source-control-azure-devops",
